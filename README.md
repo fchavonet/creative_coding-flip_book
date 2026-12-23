@@ -21,13 +21,14 @@ The design mimics the real-life experience of flipping through the pages of a bo
 
 ## File Description
 
-| **FILE**     | **DESCRIPTION**                                     |
-| :----------: | --------------------------------------------------- |
-| `assets`     | Contains the resources required for the repository. |
-| `index.html` | Main HTML structure for the project.                |
-| `style.css`  | Styles and animations for the project.              |
-| `script.js`  | Behavior script for interactivity.                  |
-| `README.md`  | The README file you are currently reading 😉.       |
+| **FILE**     | **DESCRIPTION**                                                                      |
+| :----------: | ------------------------------------------------------------------------------------ |
+| `assets`     | Contains the resources required for the repository.                                  |
+| `index.html` | Main HTML structure for the project.                                                 |
+| `style.css`  | Styles and animations for the project.                                               |
+| `script.js`  | Behavior script for interactivity.                                                   |
+| `LICENSE`    | Defines the terms and conditions for using, modifying, and distributing the project. |
+| `README.md`  | The README file you are currently reading 😉.                                        |
 
 ## Installation & Usage
 
